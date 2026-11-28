@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telco-analytics"
+version = "0.1.0"
+description = "User analytics for TellCo: overview, engagement, experience and satisfaction"
+requires-python = ">=3.9"
+dependencies = ["pandas", "numpy", "scikit-learn", "matplotlib", "seaborn", "openpyxl", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+dashboard = ["streamlit", "plotly"]
+mlops = ["mlflow"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

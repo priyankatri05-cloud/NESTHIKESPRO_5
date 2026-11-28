@@ -1,0 +1,2 @@
+run,code_version,start,end,seconds,source,params,metrics,artifacts
+satisfaction_regression,unknown,2026-11-21T13:46:20.962177,2026-11-21T13:46:43.616908,22.65,run_pipeline.py,"{""models"": ""linear_regression,random_forest"", ""test_size"": 0.2, ""rf_trees"": 100, ""rf_max_depth"": 12, ""seed"": 42}","{""linear_regression_rmse"": 0.03679014759271351, ""linear_regression_r2"": 0.8994919246615357, ""random_forest_rmse"": 0.008749777667749068, ""random_forest_r2"": 0.9943149808514801}",[]
